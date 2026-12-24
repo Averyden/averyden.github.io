@@ -2,5 +2,6 @@ export enum Languages {
   Typescript,
   VueJS,
   Python,
-  Javascript
+  Javascript,
+  Swift
 }
