@@ -86,6 +86,17 @@ interface Preview {
 }
 
 const previews: Record<string, Preview[]> = {
+  Vitals: [
+    {
+      src: '/projectPreviews/vitals/vitalPulsatingWhileDownloading.gif',
+      caption: 'the blob pulsating during a heavy download.',
+    },
+    {
+      src: '/projectPreviews/vitals/vitalsOpenMenu.png',
+      caption: 'blob when inactive, but not idle.',
+    },
+  ],
+
   Notesu: [
     { src: '/projectPreviews/notesu/addingNotes.gif', caption: 'creating notes in Notesu.' },
     {
