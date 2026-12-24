@@ -3,5 +3,6 @@ export enum Languages {
   VueJS,
   Python,
   Javascript,
-  Swift
+  Swift,
+  Metal
 }
