@@ -87,14 +87,13 @@ interface Preview {
 
 const previews: Record<string, Preview[]> = {
   Vitals: [
-    { src: '/projectPreviews/vitals.gif', caption: 'the blob breathing in the menu bar.' },
     {
       src: '/projectPreviews/vitals/vitalPulsatingWhileDownloading.gif',
-      caption: 'the blob boiling during a 7.7 MB/s download.',
+      caption: 'the blob pulsating during a heavy download.',
     },
     {
       src: '/projectPreviews/vitals/vitalsOpenMenu.png',
-      caption: 'the dashboard, 105 BPM and caffeinated.',
+      caption: 'blob when inactive, but not idle.',
     },
   ],
 
